@@ -1,0 +1,9 @@
+.idea/
+*.iml
+*.class
+
+node_modules/
+.clj-kondo/
+.ipynb_checkpoints/
+.venv/
+
